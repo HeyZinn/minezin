@@ -1,0 +1,21 @@
+{
+  "profiles": {
+    "cccbe9fb5839416e84eea191444c0035": {
+      "name": "",
+      "type": "latest-snapshot",
+      "created": "2026-11-17T19:37:56-03:00",
+      "lastUsed": "2026-11-17T19:37:56-03:00"
+    },
+    "dcab38396e7042c9a81ebd54113df4a1": {
+      "name": "",
+      "type": "latest-release",
+      "created": "2026-11-17T19:37:56-03:00",
+      "lastUsed": "2026-11-17T19:37:56-03:00"
+    }
+  },
+  "selectedProfile": "dcab38396e7042c9a81ebd54113df4a1",
+  "settings": {
+    "profileSorting": "byName"
+  },
+  "version": 6
+}
